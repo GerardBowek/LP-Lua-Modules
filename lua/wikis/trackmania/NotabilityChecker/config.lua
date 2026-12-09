@@ -82,7 +82,7 @@ local TIER_5_CAMPAIGN_POINTS = {
 }
 ---@type NotabilityCheckerConfig
 return {
-	thresholds = {notable = 250},
+	thresholds = {discussion = 250, notable = 250},
 	maxCoaches = 1,
 	tiers = {
 		[1] = {
